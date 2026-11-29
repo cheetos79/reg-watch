@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-11-30",
+   "at": "2026-11-30 08:34",
+   "checked": 25,
+   "failed": 0,
+   "new": 8,
+   "matched": 2
+  },
+  {
    "date": "2026-11-27",
    "at": "2026-11-27 13:32",
    "checked": 25,
@@ -115,12 +123,12 @@
   }
  ],
  "last": {
-  "date": "2026-11-27",
-  "at": "2026-11-27 13:32",
+  "date": "2026-11-30",
+  "at": "2026-11-30 08:34",
   "checked": 25,
   "failed": 0,
-  "new": 4,
-  "matched": 0
+  "new": 8,
+  "matched": 2
  },
  "sources": [
   {
@@ -273,9 +281,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 2,
    "error": "",
-   "latest": "2026-11-26"
+   "latest": "2026-11-27"
   },
   {
    "id": "fsc_rule",
@@ -317,9 +325,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 5,
    "error": "",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "id": "krx_rev",
@@ -328,7 +336,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 2,
+   "new": 0,
    "error": "",
    "latest": "2026-12-14"
   },
