@@ -135,6 +135,143 @@
    ],
    "found": "2026-11-30",
    "detail": ""
+  },
+  {
+   "source": "fsc_leg",
+   "source_name": "금융위원회 입법예고",
+   "area": "공시·회계",
+   "key": "88273",
+   "title": "금융투자업 신규 등록",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/po040200/88273",
+   "detail_url": "https://www.fsc.go.kr/po040200/88273",
+   "matched": false,
+   "hints": [
+    "금융투자업"
+   ],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "fsc_leg",
+   "source_name": "금융위원회 입법예고",
+   "area": "공시·회계",
+   "key": "88272",
+   "title": "금융투자업 합병 승인",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/po040200/88272",
+   "detail_url": "https://www.fsc.go.kr/po040200/88272",
+   "matched": true,
+   "hints": [
+    "금융투자업",
+    "합병"
+   ],
+   "found": "2026-12-01",
+   "detail": "금융투자업 합병 승인 2026-11-30 조회수 : 1159 담당부서 자산운용과 담당자 자산운용과 연락처 02-2100-2963 ■ 금융위원회 공고 제2026-762호 「자본시장과 금융투자업에 관한 법률」 제417조제2항에 따라 첨부와 같이 금융투자업 합병승인 사실을 공고합니다. 2026년 11월 30일 금융위원회 위원장 * 자세한 내용은 첨부파일을 참조해 주시기 바랍니다. 첨부파일 (2)"
+  },
+  {
+   "source": "fsc_rule",
+   "source_name": "금융위원회 규정변경예고",
+   "area": "공시·회계",
+   "key": "4193",
+   "title": "「서민의 금융생활 지원에 관한 규정」 일부개정고시안 재규정변경예고",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/po040301/view?noticeId=4193",
+   "detail_url": "https://www.fsc.go.kr/po040301/view?noticeId=4193",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "fsc_press",
+   "source_name": "금융위원회 보도자료",
+   "area": "공시·회계",
+   "key": "88269",
+   "title": "내년 5월부터 잠자는 카드포인트, 지역사랑상품권으로 바꿔 동네 상권서 쓴다",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/no010101/88269",
+   "detail_url": "https://www.fsc.go.kr/no010101/88269",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "fsc_press",
+   "source_name": "금융위원회 보도자료",
+   "area": "공시·회계",
+   "key": "88268",
+   "title": "새도약기금, 채무자 상환능력 심사를 거쳐 장기연체채권 2.3조원(15.3만명) 소각",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/no010101/88268",
+   "detail_url": "https://www.fsc.go.kr/no010101/88268",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "fsc_press",
+   "source_name": "금융위원회 보도자료",
+   "area": "공시·회계",
+   "key": "88267",
+   "title": "보험 광고에 대한 금융소비자보호법 위반 제재 조치 및 유의사항 안내",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/no010101/88267",
+   "detail_url": "https://www.fsc.go.kr/no010101/88267",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250110",
+   "title": "26.10월중 기업의 직접금융 조달실적",
+   "date": "2026-12-01",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250110&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250110&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250103",
+   "title": "개정 전자금융거래법 시행(12.17.)에 맞춰전자금융업 대주주 변경허가, 등록 매뉴얼을 제정하였습니다.",
+   "date": "2026-11-30",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250103&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250103&menuNo=200218",
+   "matched": false,
+   "hints": [
+    "주주"
+   ],
+   "found": "2026-12-01"
+  },
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330027786|2026-12-07",
+   "title": "파생상품시장 업무규정 시행세칙",
+   "date": "2026-12-07",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": false,
+   "hints": [
+    "규정",
+    "세칙"
+   ],
+   "found": "2026-12-01"
   }
  ]
 }
