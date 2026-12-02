@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-12-03",
+   "at": "2026-12-03 02:52",
+   "checked": 25,
+   "failed": 2,
+   "new": 15,
+   "matched": 8
+  },
+  {
    "date": "2026-12-02",
    "at": "2026-12-02 08:40",
    "checked": 25,
@@ -155,12 +163,12 @@
   }
  ],
  "last": {
-  "date": "2026-12-02",
-  "at": "2026-12-02 08:40",
+  "date": "2026-12-03",
+  "at": "2026-12-03 02:52",
   "checked": 25,
   "failed": 2,
-  "new": 1,
-  "matched": 1
+  "new": 15,
+  "matched": 8
  },
  "sources": [
   {
@@ -313,9 +321,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-01"
+   "latest": "2026-12-02"
   },
   {
    "id": "fsc_rule",
@@ -335,9 +343,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 6,
    "error": "",
-   "latest": "2026-12-01"
+   "latest": "2026-12-02"
   },
   {
    "id": "fss_rule",
@@ -357,7 +365,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 4,
    "error": "",
    "latest": "2026-12-02"
   },
@@ -388,9 +396,9 @@
    "type": "board",
    "ok": true,
    "count": 30,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-11-09"
+   "latest": "2026-12-02"
   },
   {
    "id": "kasb_press",
@@ -399,9 +407,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 3,
    "error": "",
-   "latest": "2026-11-27"
+   "latest": "2026-12-02"
   },
   {
    "id": "moleg_commercial",
