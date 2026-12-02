@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-03",
+   "at": "2026-12-03 08:41",
+   "checked": 25,
+   "failed": 2,
+   "new": 2,
+   "matched": 1
+  },
+  {
+   "date": "2026-12-03",
    "at": "2026-12-03 02:52",
    "checked": 25,
    "failed": 2,
@@ -164,11 +172,11 @@
  ],
  "last": {
   "date": "2026-12-03",
-  "at": "2026-12-03 02:52",
+  "at": "2026-12-03 08:41",
   "checked": 25,
   "failed": 2,
-  "new": 15,
-  "matched": 8
+  "new": 2,
+  "matched": 1
  },
  "sources": [
   {
@@ -321,7 +329,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-02"
   },
@@ -343,7 +351,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 6,
+   "new": 0,
    "error": "",
    "latest": "2026-12-02"
   },
@@ -365,9 +373,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 4,
+   "new": 2,
    "error": "",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
    "id": "krx_rev",
@@ -396,7 +404,7 @@
    "type": "board",
    "ok": true,
    "count": 30,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-02"
   },
@@ -407,7 +415,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 0,
    "error": "",
    "latest": "2026-12-02"
   },
