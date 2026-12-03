@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-04",
+   "at": "2026-12-04 08:40",
+   "checked": 25,
+   "failed": 2,
+   "new": 0,
+   "matched": 0
+  },
+  {
+   "date": "2026-12-04",
    "at": "2026-12-04 06:50",
    "checked": 25,
    "failed": 2,
@@ -180,11 +188,11 @@
  ],
  "last": {
   "date": "2026-12-04",
-  "at": "2026-12-04 06:50",
+  "at": "2026-12-04 08:40",
   "checked": 25,
   "failed": 2,
-  "new": 13,
-  "matched": 3
+  "new": 0,
+  "matched": 0
  },
  "sources": [
   {
@@ -359,7 +367,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 5,
+   "new": 0,
    "error": "",
    "latest": "2026-12-03"
   },
@@ -370,7 +378,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-03"
   },
@@ -381,7 +389,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 7,
+   "new": 0,
    "error": "",
    "latest": "2026-12-04"
   },
