@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-04",
+   "at": "2026-12-04 20:18",
+   "checked": 25,
+   "failed": 2,
+   "new": 4,
+   "matched": 1
+  },
+  {
+   "date": "2026-12-04",
    "at": "2026-12-04 08:40",
    "checked": 25,
    "failed": 2,
@@ -188,11 +196,11 @@
  ],
  "last": {
   "date": "2026-12-04",
-  "at": "2026-12-04 08:40",
+  "at": "2026-12-04 20:18",
   "checked": 25,
   "failed": 2,
-  "new": 0,
-  "matched": 0
+  "new": 4,
+  "matched": 1
  },
  "sources": [
   {
@@ -356,9 +364,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-11-30"
+   "latest": "2026-12-04"
   },
   {
    "id": "fsc_press",
@@ -367,9 +375,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "id": "fss_rule",
@@ -389,7 +397,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 2,
    "error": "",
    "latest": "2026-12-04"
   },
