@@ -59,6 +59,48 @@
    "matched": false,
    "hints": [],
    "found": "2026-12-04"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250351",
+   "title": "금융과 경제생활 과목 관련 겨울방학 금융과목 교사 연수를 실시합니다",
+   "date": "2026-12-07",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250351&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250351&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-07"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250350",
+   "title": "2026년 3분기 자산운용회사 영업실적(잠정)",
+   "date": "2026-12-07",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250350&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250350&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-07"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250348",
+   "title": "경기도 특사경 등 지자체와 대부중개사이트 공동점검 결과, 파악된 소비자 유의사항을 안내드립니다",
+   "date": "2026-12-06",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250348&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250348&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-07"
   }
  ]
 }
