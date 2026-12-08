@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-08",
+   "at": "2026-12-08 16:27",
+   "checked": 25,
+   "failed": 2,
+   "new": 3,
+   "matched": 0
+  },
+  {
+   "date": "2026-12-08",
    "at": "2026-12-08 08:40",
    "checked": 25,
    "failed": 2,
@@ -220,11 +228,11 @@
  ],
  "last": {
   "date": "2026-12-08",
-  "at": "2026-12-08 08:40",
+  "at": "2026-12-08 16:27",
   "checked": 25,
   "failed": 2,
-  "new": 5,
-  "matched": 2
+  "new": 3,
+  "matched": 0
  },
  "sources": [
   {
@@ -245,7 +253,7 @@
    "type": "law",
    "ok": true,
    "count": 15,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-08"
   },
@@ -401,7 +409,7 @@
    "count": 10,
    "new": 1,
    "error": "",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "id": "fss_rule",
@@ -421,7 +429,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 2,
    "error": "",
    "latest": "2026-12-08"
   },
@@ -433,7 +441,8 @@
    "ok": false,
    "count": 0,
    "new": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "PC 수집 결과가 아직 없음(국내 PC에서만 수집하는 출처)",
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -443,7 +452,8 @@
    "ok": false,
    "count": 0,
    "new": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "PC 수집 결과가 아직 없음(국내 PC에서만 수집하는 출처)",
+   "carried": true
   },
   {
    "id": "kasb_std",
