@@ -257,6 +257,28 @@ def read_board(src, state):
 
 READERS = {"law": read_law, "admrul": read_admrul, "board": read_board}
 
+PC_STALE_DAYS = 4  # PC 수집이 이 일수를 넘겨 없으면 실패로 표시(주말·연휴 하루는 넘어감)
+
+
+def carried_row(row, prev):
+    """PC 전용 출처를 PC가 아닌 곳에서 돌릴 때: 접속하지 않고 PC 수집의 마지막 결과를 옮겨 싣는다."""
+    at = (prev or {}).get("checked_at", "")
+    if not at:
+        row["error"] = "PC 수집 결과가 아직 없음(국내 PC에서만 수집하는 출처)"
+    else:
+        row.update({k: prev[k] for k in ("ok", "count", "error", "latest") if k in prev})
+        row["checked_at"] = at
+        try:
+            age = (now_kst().replace(tzinfo=None) - datetime.strptime(at, "%Y-%m-%d %H:%M")).days
+        except ValueError:
+            age = 0
+        if age >= PC_STALE_DAYS:
+            row["ok"], row["error"] = False, "PC 수집이 %d일째 없음(마지막 %s)" % (age, at)
+    row["new"], row["carried"] = 0, True
+    print("  [%s] %-18s PC 수집 결과 사용(%s) %s %s" % ("정상" if row["ok"] else "실패", row["id"], at or "없음",
+                                                row["name"], row["error"]), flush=True)
+    return row
+
 
 # ---------------------------------------------------------------- 관련성 표시
 def classify(item, src, cfg):
@@ -313,11 +335,21 @@ def run(args):
     pending_keys = {(p["source"], p["key"]) for p in pending["items"]}
     report, new_items = [], []
 
+    on_pc = os.environ.get("REG_WATCH_PC") == "1"
+    prev_rows = {r.get("id"): r for r in status.get("sources", [])}
+    stamp = now_kst().strftime("%Y-%m-%d %H:%M")
+
     for src in cfg["sources"]:
         if args.only and src["id"] not in args.only:
             continue
         row = {"id": src["id"], "name": src["name"], "area": src.get("area", ""), "type": src["type"],
                "ok": False, "count": 0, "new": 0, "error": ""}
+        if src.get("pc_only") and not on_pc:
+            # 해외·데이터센터 접속을 막는 사이트. 국내 PC 수집(check-pc.yml)의 마지막 결과를 그대로 싣는다.
+            report.append(carried_row(row, prev_rows.get(src["id"])))
+            continue
+        if src.get("pc_only"):
+            row["checked_at"] = stamp
         try:
             items = READERS[src["type"]](src, state)
             if not items and not src.get("allow_empty"):
@@ -357,6 +389,7 @@ def run(args):
         entry["detail"] = fetch_detail(entry)
 
     failed = [r for r in report if not r["ok"]]
+    attempted = [r for r in report if not r.get("carried")]
     summary = {"date": today, "at": now_kst().strftime("%Y-%m-%d %H:%M"),
                "checked": len(report), "failed": len(failed),
                "new": len(new_items), "matched": sum(1 for e in new_items if e["matched"])}
@@ -367,7 +400,7 @@ def run(args):
     if args.dry_run:
         return 0
 
-    if report and len(failed) == len(report):
+    if attempted and all(not r["ok"] for r in attempted):
         # 모든 출처가 실패한 것은 사이트가 아니라 실행 환경 문제다(망 차단 등).
         # 마지막 정상 수집 결과를 덮어쓰지 않고, 점검 기록에 실패 한 줄만 남긴 뒤 3으로 끝낸다.
         if not args.only and not args.no_fail_log:

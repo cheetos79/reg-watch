@@ -1,0 +1,30 @@
+name: pc-check
+
+# 국내 PC(self-hosted runner)에서 수집한다. 한국거래소 규정 사이트처럼 해외·데이터센터 접속을
+# 막는 출처(sources.json의 pc_only)는 여기서만 수집된다.
+# - 평일 09시, 11시(한국 시각). 09시 수집이 정상으로 끝났으면 11시는 건너뛴다.
+# - PC가 꺼져 있으면 실행이 대기하다가 PC가 켜지면 돈다(GitHub는 하루까지 대기).
+#   그 사이 못 잡은 항목은 다음 수집 때 한꺼번에 잡힌다.
+# 공개 저장소이므로 이 워크플로는 pull_request로 돌지 않게 둔다.
+on:
+  schedule:
+    - cron: "0 0,2 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reg-watch-data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: [self-hosted, reg-watch-pc]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 출처 수집과 반영
+        run: python scripts/pc_collect.py
