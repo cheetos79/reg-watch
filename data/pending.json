@@ -43,6 +43,41 @@
     "공시"
    ],
    "found": "2026-12-08"
+  },
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330029717|",
+   "title": "증권시장 청산결제 업무규정",
+   "date": "",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": false,
+   "hints": [
+    "규정"
+   ],
+   "found": "2026-12-08"
+  },
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330014540|2026-09-23",
+   "title": "유가증권시장 상장규정",
+   "date": "2026-09-23",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "상장",
+    "유가증권시장",
+    "규정"
+   ],
+   "found": "2026-12-08",
+   "detail": ""
   }
  ]
 }
