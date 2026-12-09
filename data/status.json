@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-09",
+   "at": "2026-12-09 16:09",
+   "checked": 25,
+   "failed": 0,
+   "new": 8,
+   "matched": 4
+  },
+  {
+   "date": "2026-12-09",
    "at": "2026-12-09 08:39",
    "checked": 25,
    "failed": 0,
@@ -252,11 +260,11 @@
  ],
  "last": {
   "date": "2026-12-09",
-  "at": "2026-12-09 08:39",
+  "at": "2026-12-09 16:09",
   "checked": 25,
   "failed": 0,
-  "new": 0,
-  "matched": 0
+  "new": 8,
+  "matched": 4
  },
  "sources": [
   {
@@ -387,9 +395,9 @@
    "type": "admrul",
    "ok": true,
    "count": 1,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-11-03"
+   "latest": "2026-12-09"
   },
   {
    "id": "adm_audit",
@@ -409,9 +417,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 3,
    "error": "",
-   "latest": "2026-12-02"
+   "latest": "2026-12-09"
   },
   {
    "id": "fsc_rule",
@@ -431,9 +439,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-08"
+   "latest": "2026-12-09"
   },
   {
    "id": "fss_rule",
@@ -453,9 +461,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 3,
    "error": "",
-   "latest": "2026-12-08"
+   "latest": "2026-12-09"
   },
   {
    "id": "krx_rev",
