@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-11",
+   "at": "2026-12-11 20:47",
+   "checked": 25,
+   "failed": 0,
+   "new": 13,
+   "matched": 3
+  },
+  {
+   "date": "2026-12-11",
    "at": "2026-12-11 09:26",
    "checked": 25,
    "failed": 0,
@@ -284,11 +292,11 @@
  ],
  "last": {
   "date": "2026-12-11",
-  "at": "2026-12-11 09:26",
+  "at": "2026-12-11 20:47",
   "checked": 25,
   "failed": 0,
-  "new": 1,
-  "matched": 0
+  "new": 13,
+  "matched": 3
  },
  "sources": [
   {
@@ -441,9 +449,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 5,
    "error": "",
-   "latest": "2026-12-10"
+   "latest": "2026-12-11"
   },
   {
    "id": "fsc_rule",
@@ -452,9 +460,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 2,
    "error": "",
-   "latest": "2026-12-04"
+   "latest": "2026-12-11"
   },
   {
    "id": "fsc_press",
@@ -463,9 +471,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-10"
+   "latest": "2026-12-11"
   },
   {
    "id": "fss_rule",
@@ -474,9 +482,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 4,
    "error": "",
-   "latest": "2026-12-03"
+   "latest": "2026-12-11"
   },
   {
    "id": "fss_press",
@@ -485,9 +493,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-10"
+   "latest": "2026-12-11"
   },
   {
    "id": "krx_rev",
@@ -498,8 +506,9 @@
    "count": 10,
    "new": 0,
    "error": "",
+   "latest": "2026-12-14",
    "checked_at": "2026-12-11 09:25",
-   "latest": "2026-12-14"
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -508,10 +517,11 @@
    "type": "board",
    "ok": true,
    "count": 8,
-   "new": 1,
+   "new": 0,
    "error": "",
+   "latest": "2026-12-09",
    "checked_at": "2026-12-11 09:25",
-   "latest": "2026-12-09"
+   "carried": true
   },
   {
    "id": "kasb_std",
