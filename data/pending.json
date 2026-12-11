@@ -1,3 +1,21 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "krx_notice",
+   "source_name": "한국거래소 규정 제·개정 예고",
+   "area": "공시",
+   "key": "330030384",
+   "title": "파생상품시장 업무규정 시행세칙 개정 예고",
+   "date": "2026-12-09",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": false,
+   "hints": [
+    "규정",
+    "세칙"
+   ],
+   "found": "2026-12-11"
+  }
+ ]
 }
