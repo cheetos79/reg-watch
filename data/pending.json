@@ -210,6 +210,34 @@
    "matched": false,
    "hints": [],
    "found": "2026-12-11"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250480",
+   "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
+   "date": "2026-12-13",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250480&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250480&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-14"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250479",
+   "title": "택배, 교통범칙금 사칭 스미싱 증가 소비자경보 발령",
+   "date": "2026-12-13",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-14"
   }
  ]
 }

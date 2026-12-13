@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-12-14",
+   "at": "2026-12-14 08:36",
+   "checked": 25,
+   "failed": 2,
+   "new": 2,
+   "matched": 0
+  },
+  {
    "date": "2026-12-12",
    "at": "2026-12-12 03:30",
    "checked": 25,
@@ -299,11 +307,11 @@
   }
  ],
  "last": {
-  "date": "2026-12-12",
-  "at": "2026-12-12 03:30",
+  "date": "2026-12-14",
+  "at": "2026-12-14 08:36",
   "checked": 25,
-  "failed": 0,
-  "new": 0,
+  "failed": 2,
+  "new": 2,
   "matched": 0
  },
  "sources": [
@@ -501,9 +509,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 2,
    "error": "",
-   "latest": "2026-12-11"
+   "latest": "2026-12-13"
   },
   {
    "id": "krx_rev",
@@ -514,8 +522,9 @@
    "count": 10,
    "new": 0,
    "error": "",
+   "latest": "2026-12-14",
    "checked_at": "2026-12-12 03:30",
-   "latest": "2026-12-14"
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -526,30 +535,29 @@
    "count": 8,
    "new": 0,
    "error": "",
+   "latest": "2026-12-09",
    "checked_at": "2026-12-12 03:30",
-   "latest": "2026-12-09"
+   "carried": true
   },
   {
    "id": "kasb_std",
    "name": "한국회계기준원 회계기준 게시판",
    "area": "회계",
    "type": "board",
-   "ok": true,
-   "count": 30,
+   "ok": false,
+   "count": 0,
    "new": 0,
-   "error": "",
-   "latest": "2026-12-02"
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
   },
   {
    "id": "kasb_press",
    "name": "한국회계기준원 보도자료",
    "area": "회계",
    "type": "board",
-   "ok": true,
-   "count": 10,
+   "ok": false,
+   "count": 0,
    "new": 0,
-   "error": "",
-   "latest": "2026-12-02"
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
   },
   {
    "id": "moleg_commercial",
