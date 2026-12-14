@@ -14,8 +14,10 @@ on:
 permissions:
   contents: write
 
+# 다른 수집과 같은 그룹에 두면, PC가 꺼져 대기 중인 실행이 GitHub 서버 수집까지 막는다. 그래서 따로 둔다.
+# 동시에 올리다 부딪히면 pc_collect.py가 최신 main을 받아 다시 수집한다.
 concurrency:
-  group: reg-watch-data
+  group: reg-watch-pc
   cancel-in-progress: false
 
 jobs:
