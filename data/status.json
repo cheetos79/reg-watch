@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-14",
+   "at": "2026-12-14 11:21",
+   "checked": 25,
+   "failed": 0,
+   "new": 0,
+   "matched": 0
+  },
+  {
+   "date": "2026-12-14",
    "at": "2026-12-14 11:20",
    "checked": 25,
    "failed": 1,
@@ -316,11 +324,11 @@
  ],
  "last": {
   "date": "2026-12-14",
-  "at": "2026-12-14 11:20",
+  "at": "2026-12-14 11:21",
   "checked": 25,
-  "failed": 1,
-  "new": 3,
-  "matched": 1
+  "failed": 0,
+  "new": 0,
+  "matched": 0
  },
  "sources": [
   {
@@ -473,7 +481,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-14"
   },
@@ -484,7 +492,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-14"
   },
@@ -495,7 +503,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-14"
   },
@@ -504,10 +512,11 @@
    "name": "금융감독원 세칙 제·개정 예고",
    "area": "공시·회계",
    "type": "board",
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 10,
    "new": 0,
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "error": "",
+   "latest": "2026-12-11"
   },
   {
    "id": "fss_press",
