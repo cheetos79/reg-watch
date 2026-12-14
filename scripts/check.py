@@ -40,6 +40,7 @@ _dead_hosts = {}
 _host_fails = {}
 DEAD_AFTER = 3  # 같은 사이트에서 연속 이 횟수만큼 실패해야 이번 실행에서 포기
 TIMEOUT = 15
+RETRY_WAIT = 45  # 실패한 출처를 다시 읽기 전에 기다리는 시간(초)
 
 
 # ---------------------------------------------------------------- 공통 도구
@@ -339,15 +340,12 @@ def run(args):
     prev_rows = {r.get("id"): r for r in status.get("sources", [])}
     stamp = now_kst().strftime("%Y-%m-%d %H:%M")
 
-    for src in cfg["sources"]:
-        if args.only and src["id"] not in args.only:
-            continue
+    def read_source(src):
         row = {"id": src["id"], "name": src["name"], "area": src.get("area", ""), "type": src["type"],
                "ok": False, "count": 0, "new": 0, "error": ""}
         if src.get("pc_only") and not on_pc:
             # 해외·데이터센터 접속을 막는 사이트. 국내 PC 수집(check-pc.yml)의 마지막 결과를 그대로 싣는다.
-            report.append(carried_row(row, prev_rows.get(src["id"])))
-            continue
+            return carried_row(row, prev_rows.get(src["id"]))
         if src.get("pc_only"):
             row["checked_at"] = stamp
         try:
@@ -380,10 +378,26 @@ def run(args):
             st["seen"] = st["seen"][-SEEN_CAP:]
         except Exception as exc:  # noqa: BLE001
             row["error"] = "%s: %s" % (type(exc).__name__, str(exc)[:160])
-        report.append(row)
         print("  [%s] %-18s 항목 %3d 신규 %2d %s %s" % ("정상" if row["ok"] else "실패", row["id"], row["count"],
                                                   row["new"], row["name"], row["error"]), flush=True)
+        return row
+
+    todo = [src for src in cfg["sources"] if not args.only or src["id"] in args.only]
+    for src in todo:
+        report.append(read_source(src))
         time.sleep(0.4)
+
+    # 일시적 장애(연결 끊김, TLS 오류, 5xx)는 잠시 뒤 한 번 더 읽는다. 403·404처럼 다시 해도 같은 응답은 제외.
+    again = [i for i, r in enumerate(report) if not r["ok"] and not r.get("carried")
+             and not re.search(r"HTTP Error 4\d\d", r["error"])]
+    if again and len(again) < len([r for r in report if not r.get("carried")]):
+        print("실패 %d곳을 %d초 뒤 다시 읽음" % (len(again), RETRY_WAIT), flush=True)
+        time.sleep(RETRY_WAIT)
+        _dead_hosts.clear()
+        _host_fails.clear()
+        for i in again:
+            report[i] = read_source(todo[i])
+            time.sleep(0.4)
 
     for entry in [e for e in new_items if e["matched"]][:DETAIL_LIMIT]:
         entry["detail"] = fetch_detail(entry)
