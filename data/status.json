@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-12-15",
+   "at": "2026-12-15 08:33",
+   "checked": 25,
+   "failed": 0,
+   "new": 0,
+   "matched": 0
+  },
+  {
    "date": "2026-12-14",
    "at": "2026-12-14 19:14",
    "checked": 25,
@@ -347,11 +355,11 @@
   }
  ],
  "last": {
-  "date": "2026-12-14",
-  "at": "2026-12-14 19:14",
+  "date": "2026-12-15",
+  "at": "2026-12-15 08:33",
   "checked": 25,
   "failed": 0,
-  "new": 2,
+  "new": 0,
   "matched": 0
  },
  "sources": [
@@ -538,7 +546,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 2,
+   "new": 0,
    "error": "",
    "latest": "2026-12-14"
   },
@@ -562,9 +570,8 @@
    "count": 10,
    "new": 0,
    "error": "",
-   "latest": "2026-12-14",
-   "checked_at": "2026-12-14 12:05",
-   "carried": true
+   "checked_at": "2026-12-15 08:33",
+   "latest": "2026-12-14"
   },
   {
    "id": "krx_notice",
@@ -575,9 +582,8 @@
    "count": 8,
    "new": 0,
    "error": "",
-   "latest": "2026-12-09",
-   "checked_at": "2026-12-14 12:05",
-   "carried": true
+   "checked_at": "2026-12-15 08:33",
+   "latest": "2026-12-09"
   },
   {
    "id": "kasb_std",
