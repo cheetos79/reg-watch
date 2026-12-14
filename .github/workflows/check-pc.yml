@@ -10,6 +10,11 @@ on:
   schedule:
     - cron: "0 0,1,2 * * 1-5"
   workflow_dispatch:
+  # 수집에 실패한 출처가 있으면 scripts/collect.sh가 pc-request.txt를 올린다. 그러면 PC가 바로 수집한다.
+  push:
+    branches: [main]
+    paths:
+      - "pc-request.txt"
 
 permissions:
   contents: write

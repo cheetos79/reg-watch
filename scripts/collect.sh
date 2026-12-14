@@ -60,7 +60,8 @@ give_up() {
 
 stamp=$(now_kst '%Y-%m-%d %H:%M:%S')
 echo "$stamp" > collect-request.txt
-git add -A data collect-request.txt
+echo "$stamp" > pc-request.txt   # 국내 PC에도 수집을 맡긴다(check-pc.yml). PC가 꺼져 있으면 켜질 때 돈다
+git add -A data collect-request.txt pc-request.txt
 git commit -qm "수집 요청 $stamp" || give_up "수집 요청을 기록하지 못함"
 if ! { git pull -q --rebase origin main && git push -q origin HEAD:main; }; then
   give_up "수집 요청을 올리지 못함"
