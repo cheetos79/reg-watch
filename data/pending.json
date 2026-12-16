@@ -1,3 +1,49 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "fss_rule",
+   "source_name": "금융감독원 세칙 제·개정 예고",
+   "area": "공시·회계",
+   "key": "4607",
+   "title": "보험업감독업무시행세칙",
+   "date": "2026-12-15",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4607&menuNo=200489",
+   "detail_url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4607&menuNo=200489",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-16"
+  },
+  {
+   "source": "fss_rule",
+   "source_name": "금융감독원 세칙 제·개정 예고",
+   "area": "공시·회계",
+   "key": "4591",
+   "title": "금융투자업규정시행세칙",
+   "date": "2026-12-15",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4591&menuNo=200489",
+   "detail_url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4591&menuNo=200489",
+   "matched": true,
+   "hints": [
+    "금융투자업"
+   ],
+   "found": "2026-12-16",
+   "detail": "금융투자업규정시행세칙 2. 규정의 제∙개정 취지 연금저축 가입자보호 및 감독업무의 효율성 제고를 위해 세법 개정사항 및 금융시장 환경변화 등을 반영하여 업무보고서 서식 신설 및 개정 3. 규정의 제∙개정 내용 □연금저축펀드 운용현황표(PP006) 신설 ◦연금저축펀드의 상품별(ETF, 리츠, 기타 공모펀드 등), 운용자산(주식, 채권 등)별 세부 운용현황 파악을 위한 업무보고서 신설 □수수료 등 비용현황표(PP007) 신설 ◦연금저축 상품유형(펀드, 보험, 신탁)에 따라 가입자가 부담하는 수수료 및 비용 관련 업무보고서 신설 □계좌이체 현황표(PP008) 신설 ◦계좌이체를 통한 자금 유출입 현황을 상품별·이수관 기관별로 구분하여 집계하기 위한 업무보고서 신설 □납입액의 자금원천 현황표(PP009) 신설 ◦연금저축 납입금액 자금원천의 세부 항목(일반납입액, ISA전환금액, 주택차익, 과세특례금액) 관련 업무보고서 신설 □연금수령형태·기간별 계약현황표(PP002) 개정 ◦당해연도 연금 수령 개시 계약에 대한 보고항목(건수, 적립금) 추가 □업무보고서 서식 작성기준 정비 ◦세칙 외 별도 지침으로 배포·안내했던 현행 업무보고서*의 작성요령을 서식 내에 명시하여 작성기준 명확화 * (1) 연금저축 계약현황표(PP001), (2) 연금수령형태별, 수령기간별 연금저축계약현황표(PP002), (3) 연금저축 납입금액별 현황표(PP003), (4) 연금저축 지급금 현황표(PP004), (5) 연금저축 지급금액별 현황표(PP005) ※ 금번 시행세칙 개정사항은 ’27.1분기 대상 업무보고서부터 적용 예정 4. 기타 필요사항 없음 5. 의견제출시한(도착기준) 2027-01-25 6. 접수부서, 담당자, 전화번호, 팩스번호 연금감독실 연금혁신팀 오지은 선임 (전화: 02-3145-5187, fax: 02-3145-5189, e-mail : rpension@fss.or.kr) 첨부파일 금융투자업규정시행세칙 개정 사전예고안_5717299276295358.hwp 다운로드 (별첨) 연금저축업무보고서 서식(개정안)_5717299291415953.xlsx 다운로드"
+  },
+  {
+   "source": "fss_rule",
+   "source_name": "금융감독원 세칙 제·개정 예고",
+   "area": "공시·회계",
+   "key": "4590",
+   "title": "보험업감독업무시행세칙",
+   "date": "2026-12-15",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4590&menuNo=200489",
+   "detail_url": "https://www.fss.or.kr/fss/job/lrgRegItnPrvntc/view.do?lrgSlno=4590&menuNo=200489",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-16"
+  }
+ ]
 }
