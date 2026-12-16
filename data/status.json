@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-16",
+   "at": "2026-12-16 17:48",
+   "checked": 25,
+   "failed": 0,
+   "new": 18,
+   "matched": 4
+  },
+  {
+   "date": "2026-12-16",
    "at": "2026-12-16 11:03",
    "checked": 25,
    "failed": 0,
@@ -372,11 +380,11 @@
  ],
  "last": {
   "date": "2026-12-16",
-  "at": "2026-12-16 11:03",
+  "at": "2026-12-16 17:48",
   "checked": 25,
   "failed": 0,
-  "new": 3,
-  "matched": 1
+  "new": 18,
+  "matched": 4
  },
  "sources": [
   {
@@ -528,10 +536,10 @@
    "area": "공시·회계",
    "type": "board",
    "ok": true,
-   "count": 10,
-   "new": 0,
+   "count": 11,
+   "new": 7,
    "error": "",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "id": "fsc_rule",
@@ -551,7 +559,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 4,
    "error": "",
    "latest": "2026-12-16"
   },
@@ -562,9 +570,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "id": "fss_press",
@@ -573,7 +581,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 6,
    "error": "",
    "latest": "2026-12-16"
   },
@@ -586,9 +594,8 @@
    "count": 10,
    "new": 0,
    "error": "",
-   "latest": "2026-12-14",
-   "checked_at": "2026-12-15 08:33",
-   "carried": true
+   "checked_at": "2026-12-16 17:47",
+   "latest": "2026-12-14"
   },
   {
    "id": "krx_notice",
@@ -599,9 +606,8 @@
    "count": 8,
    "new": 0,
    "error": "",
-   "latest": "2026-12-09",
-   "checked_at": "2026-12-15 08:33",
-   "carried": true
+   "checked_at": "2026-12-16 17:47",
+   "latest": "2026-12-09"
   },
   {
    "id": "kasb_std",
