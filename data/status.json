@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-12-16",
+   "at": "2026-12-16 11:01",
+   "checked": 25,
+   "failed": 2,
+   "new": 15,
+   "matched": 1
+  },
+  {
    "date": "2026-12-15",
    "at": "2026-12-15 08:33",
    "checked": 25,
@@ -355,12 +363,12 @@
   }
  ],
  "last": {
-  "date": "2026-12-15",
-  "at": "2026-12-15 08:33",
+  "date": "2026-12-16",
+  "at": "2026-12-16 11:01",
   "checked": 25,
-  "failed": 0,
-  "new": 0,
-  "matched": 0
+  "failed": 2,
+  "new": 15,
+  "matched": 1
  },
  "sources": [
   {
@@ -401,11 +409,10 @@
    "name": "주식회사 등의 외부감사에 관한 법률",
    "area": "회계",
    "type": "law",
-   "ok": true,
-   "count": 15,
+   "ok": false,
+   "count": 0,
    "new": 0,
-   "error": "",
-   "latest": "2025-04-01"
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "id": "law_audit_dec",
@@ -513,9 +520,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-14"
+   "latest": "2026-12-15"
   },
   {
    "id": "fsc_rule",
@@ -524,9 +531,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 2,
    "error": "",
-   "latest": "2026-12-14"
+   "latest": "2026-12-16"
   },
   {
    "id": "fsc_press",
@@ -535,20 +542,19 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 4,
    "error": "",
-   "latest": "2026-12-14"
+   "latest": "2026-12-16"
   },
   {
    "id": "fss_rule",
    "name": "금융감독원 세칙 제·개정 예고",
    "area": "공시·회계",
    "type": "board",
-   "ok": true,
-   "count": 10,
+   "ok": false,
+   "count": 0,
    "new": 0,
-   "error": "",
-   "latest": "2026-12-14"
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "id": "fss_press",
@@ -557,9 +563,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 8,
    "error": "",
-   "latest": "2026-12-14"
+   "latest": "2026-12-16"
   },
   {
    "id": "krx_rev",
@@ -570,8 +576,9 @@
    "count": 10,
    "new": 0,
    "error": "",
+   "latest": "2026-12-14",
    "checked_at": "2026-12-15 08:33",
-   "latest": "2026-12-14"
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -582,8 +589,9 @@
    "count": 8,
    "new": 0,
    "error": "",
+   "latest": "2026-12-09",
    "checked_at": "2026-12-15 08:33",
-   "latest": "2026-12-09"
+   "carried": true
   },
   {
    "id": "kasb_std",

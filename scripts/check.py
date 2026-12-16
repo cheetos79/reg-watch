@@ -41,6 +41,8 @@ _host_fails = {}
 DEAD_AFTER = 3  # 같은 사이트에서 연속 이 횟수만큼 실패해야 이번 실행에서 포기
 TIMEOUT = 15
 RETRY_WAIT = 45  # 실패한 출처를 다시 읽기 전에 기다리는 시간(초)
+BUDGET = 420  # 한 번 실행에 쓰는 시간 한도(초). 넘으면 남은 출처는 읽지 않고 실패로 적은 뒤 결과를 저장한다
+_started = time.time()
 
 
 # ---------------------------------------------------------------- 공통 도구
@@ -84,7 +86,7 @@ def is_blocked(exc):
     return "Tunnel connection failed" in text or "agent proxy" in text
 
 
-def http_get(url, tries=4):
+def http_get(url, tries=2):
     """페이지 본문을 문자열로 돌려준다. 같은 실행 안에서는 한 번만 받는다."""
     if url in _cache:
         return _cache[url]
@@ -349,6 +351,8 @@ def run(args):
         if src.get("pc_only"):
             row["checked_at"] = stamp
         try:
+            if time.time() - _started > BUDGET:
+                raise TimeoutError("실행 시간 한도(%d초)를 넘겨 읽지 않음" % BUDGET)
             items = READERS[src["type"]](src, state)
             if not items and not src.get("allow_empty"):
                 raise ValueError("항목을 하나도 읽지 못함(사이트 구조 변경 가능)")
@@ -390,7 +394,7 @@ def run(args):
     # 일시적 장애(연결 끊김, TLS 오류, 5xx)는 잠시 뒤 한 번 더 읽는다. 403·404처럼 다시 해도 같은 응답은 제외.
     again = [i for i, r in enumerate(report) if not r["ok"] and not r.get("carried")
              and not re.search(r"HTTP Error 4\d\d", r["error"])]
-    if again and len(again) < len([r for r in report if not r.get("carried")]):
+    if again and len(again) < len([r for r in report if not r.get("carried")]) and time.time() - _started < BUDGET - RETRY_WAIT:
         print("실패 %d곳을 %d초 뒤 다시 읽음" % (len(again), RETRY_WAIT), flush=True)
         time.sleep(RETRY_WAIT)
         _dead_hosts.clear()
