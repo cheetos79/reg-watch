@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250542",
+   "title": "금감원, 2026년 하반기 은행권 내부통제 워크숍 개최",
+   "date": "2026-12-17",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250542&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250542&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-17"
+  }
+ ]
 }
