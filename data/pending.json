@@ -1,3 +1,36 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250550",
+   "title": "2026년도 제32회 보험중개사 시험 최종 합격자 발표",
+   "date": "2026-12-18",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250550&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250550&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-18"
+  },
+  {
+   "source": "kasb_press",
+   "source_name": "한국회계기준원 보도자료",
+   "area": "회계",
+   "key": "540",
+   "title": "[보도자료] 2026년 K-IFRS 질의회신 교육 제공",
+   "date": "2026-12-18",
+   "effective": "",
+   "url": "https://www.kasb.or.kr/front/board/comm020List.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "IFRS",
+    "K-IFRS"
+   ],
+   "found": "2026-12-18",
+   "detail": ""
+  }
+ ]
 }

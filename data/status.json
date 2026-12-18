@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-18",
+   "at": "2026-12-18 10:44",
+   "checked": 25,
+   "failed": 0,
+   "new": 2,
+   "matched": 1
+  },
+  {
+   "date": "2026-12-18",
    "at": "2026-12-18 08:34",
    "checked": 25,
    "failed": 0,
@@ -412,11 +420,11 @@
  ],
  "last": {
   "date": "2026-12-18",
-  "at": "2026-12-18 08:34",
+  "at": "2026-12-18 10:44",
   "checked": 25,
   "failed": 0,
-  "new": 8,
-  "matched": 4
+  "new": 2,
+  "matched": 1
  },
  "sources": [
   {
@@ -569,7 +577,7 @@
    "type": "board",
    "ok": true,
    "count": 11,
-   "new": 3,
+   "new": 0,
    "error": "",
    "latest": "2026-12-17"
   },
@@ -591,7 +599,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-17"
   },
@@ -624,10 +632,11 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 0,
    "error": "",
+   "latest": "2027-01-01",
    "checked_at": "2026-12-18 08:33",
-   "latest": "2027-01-01"
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -638,8 +647,9 @@
    "count": 8,
    "new": 0,
    "error": "",
+   "latest": "2026-12-09",
    "checked_at": "2026-12-18 08:33",
-   "latest": "2026-12-09"
+   "carried": true
   },
   {
    "id": "kasb_std",
@@ -659,9 +669,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-02"
+   "latest": "2026-12-18"
   },
   {
    "id": "moleg_commercial",
