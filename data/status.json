@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-22",
+   "at": "2026-12-22 12:30",
+   "checked": 25,
+   "failed": 0,
+   "new": 15,
+   "matched": 7
+  },
+  {
+   "date": "2026-12-22",
    "at": "2026-12-22 08:33",
    "checked": 25,
    "failed": 0,
@@ -444,11 +452,11 @@
  ],
  "last": {
   "date": "2026-12-22",
-  "at": "2026-12-22 08:33",
+  "at": "2026-12-22 12:30",
   "checked": 25,
   "failed": 0,
-  "new": 22,
-  "matched": 11
+  "new": 15,
+  "matched": 7
  },
  "sources": [
   {
@@ -557,7 +565,7 @@
    "type": "law",
    "ok": true,
    "count": 15,
-   "new": 3,
+   "new": 0,
    "error": "",
    "latest": "2026-12-22"
   },
@@ -601,9 +609,9 @@
    "type": "board",
    "ok": true,
    "count": 11,
-   "new": 3,
+   "new": 2,
    "error": "",
-   "latest": "2026-12-21"
+   "latest": "2026-12-22"
   },
   {
    "id": "fsc_rule",
@@ -612,7 +620,7 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-21"
   },
@@ -623,9 +631,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 4,
+   "new": 2,
    "error": "",
-   "latest": "2026-12-21"
+   "latest": "2026-12-22"
   },
   {
    "id": "fss_rule",
@@ -645,9 +653,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 6,
    "error": "",
-   "latest": "2026-12-21"
+   "latest": "2026-12-22"
   },
   {
    "id": "krx_rev",
@@ -658,8 +666,9 @@
    "count": 10,
    "new": 0,
    "error": "",
+   "latest": "2027-01-01",
    "checked_at": "2026-12-22 08:33",
-   "latest": "2027-01-01"
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -668,10 +677,11 @@
    "type": "board",
    "ok": true,
    "count": 8,
-   "new": 2,
+   "new": 0,
    "error": "",
+   "latest": "2026-12-21",
    "checked_at": "2026-12-22 08:33",
-   "latest": "2026-12-21"
+   "carried": true
   },
   {
    "id": "kasb_std",
@@ -680,7 +690,7 @@
    "type": "board",
    "ok": true,
    "count": 30,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-21"
   },
