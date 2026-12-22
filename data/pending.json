@@ -225,6 +225,137 @@
    "matched": false,
    "hints": [],
    "found": "2026-12-22"
+  },
+  {
+   "source": "fsc_leg",
+   "source_name": "금융위원회 입법예고",
+   "area": "공시·회계",
+   "key": "88454",
+   "title": "민간중금리대출 금리상한 고시",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/po040200/88454",
+   "detail_url": "https://www.fsc.go.kr/po040200/88454",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-23"
+  },
+  {
+   "source": "fsc_press",
+   "source_name": "금융위원회 보도자료",
+   "area": "공시·회계",
+   "key": "88451",
+   "title": "2026년 D-테스트베드 시상식 및 현장 간담회 개최",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/no010101/88451",
+   "detail_url": "https://www.fsc.go.kr/no010101/88451",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-23"
+  },
+  {
+   "source": "fsc_press",
+   "source_name": "금융위원회 보도자료",
+   "area": "공시·회계",
+   "key": "88450",
+   "title": "제6차 「생산적 금융 협의체」 개최 - 지주, 보험, 증권, 정책금융과 ’26년 추진 경과, ’27년 계획 등 논의",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://www.fsc.go.kr/no010101/88450",
+   "detail_url": "https://www.fsc.go.kr/no010101/88450",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-23"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250619",
+   "title": "2026년 D-테스트베드 시상식 및 현장 간담회 개최",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250619&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250619&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-23"
+  },
+  {
+   "source": "krx_notice",
+   "source_name": "한국거래소 규정 제·개정 예고",
+   "area": "공시",
+   "key": "330035726",
+   "title": "코스닥시장 공시규정 개정 예고",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "공시",
+    "코스닥",
+    "규정"
+   ],
+   "found": "2026-12-23",
+   "detail": ""
+  },
+  {
+   "source": "krx_notice",
+   "source_name": "한국거래소 규정 제·개정 예고",
+   "area": "공시",
+   "key": "330035674",
+   "title": "유가증권시장 공시규정 및 같은 규정 시행세칙 개정 예고",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "공시",
+    "유가증권시장",
+    "규정",
+    "세칙"
+   ],
+   "found": "2026-12-23",
+   "detail": ""
+  },
+  {
+   "source": "krx_notice",
+   "source_name": "한국거래소 규정 제·개정 예고",
+   "area": "공시",
+   "key": "330035632",
+   "title": "코넥스시장 공시규정 개정 예고",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": false,
+   "hints": [
+    "공시",
+    "규정"
+   ],
+   "found": "2026-12-23"
+  },
+  {
+   "source": "kasb_press",
+   "source_name": "한국회계기준원 보도자료",
+   "area": "회계",
+   "key": "541",
+   "title": "[보도자료] K-IFRS 제1118호 시행에 대비하여 실무 적용지원 자료와 주석공시 사례를 안내합니다",
+   "date": "2026-12-22",
+   "effective": "",
+   "url": "https://www.kasb.or.kr/front/board/comm020List.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "공시",
+    "IFRS",
+    "K-IFRS"
+   ],
+   "found": "2026-12-23",
+   "detail": ""
   }
  ]
 }
