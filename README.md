@@ -6,14 +6,13 @@
 
 | 시각(한국) | 주체 | 하는 일 |
 |---|---|---|
-| 평일 08:30 | 예약 작업(Claude) | `ROUTINE.md` 절차대로 `scripts/collect.sh`로 수집하고, 새 항목의 관련성을 판단해 `reports/날짜.json` 작성, `scripts/publish.py`로 검사·반영 |
-| 요청 시 | GitHub Actions `daily-check` | 예약 작업의 실행 환경에서 사이트 접속이 막혀 있으면 `collect-request.txt`가 올라온다. 이때 GitHub 서버가 대신 수집해 `data/`에 저장 |
-| 평일 오후 | GitHub Actions `daily-check` | 보조 수집. 07:40으로 예약했으나 GitHub 예약은 몇 시간 늦게 도는 일이 잦다. 이때 잡힌 항목은 다음 날 아침 보고서에 들어감 |
-| 실패 시 즉시, 평일 10:00 | GitHub Actions `pc-check`(국내 PC) | 국내 PC에 설치한 실행기(self-hosted runner)가 전체 출처를 수집. 해외·데이터센터 접속을 막는 출처(`sources.json`의 `pc_only`, 현재 한국거래소 규정 2곳)는 여기서만 수집된다. 08:30 수집에 실패한 출처가 있으면 `pc-request.txt`가 올라와 PC가 바로 수집하고, 그와 별개로 10시에 한 번 수집함(그날 이미 정상 수집했으면 건너뜀). 10:37 전에 잡힌 항목은 당일 보고서에 더해지고, 그 뒤에 잡힌 항목은 다음 날 아침 보고서에 들어감 |
-| 평일 10:37 | 예약 작업(Claude) | PC 수집 뒤 새로 쌓인 항목을 같은 `ROUTINE.md` 절차로 오늘 보고서에 더해 한 번 더 반영. 대기 항목이 없으면 가동 기록만 남김 |
+| 평일 10:00 | 예약 작업(Claude) | 하루 한 번의 수집과 보고서 작성. `ROUTINE.md` 절차대로 `scripts/collect.sh`로 수집하고, 새 항목의 관련성을 판단해 `reports/날짜.json` 작성, `scripts/publish.py`로 검사·반영 |
+| 10시 수집이 실패했을 때 | GitHub Actions `daily-check`, `pc-check`(국내 PC) | 실패한 출처가 있거나 PC 전용 출처(`sources.json`의 `pc_only`, 현재 한국거래소 규정 2곳)가 오늘 수집되지 않았으면 `collect-request.txt`와 `pc-request.txt`가 올라온다. GitHub 서버와 국내 PC가 대신 수집해 `data/`에 저장. PC가 꺼져 있으면 켜질 때 수집 |
+| 평일 10:37 | 예약 작업(Claude) | 위 대신 수집이 늦게 끝나 10시 보고서에 못 들어간 항목을 오늘 보고서에 더함. 오늘 수집이 이미 정상으로 끝났으면 다시 수집하지 않음 |
+| 평일 13:00 | GitHub Actions `daily-check` | 예비. 오늘 수집이 정상으로 끝난 기록이 없을 때만 수집 |
 | 수시 | GitHub Pages | `index.html`이 `data/`와 `reports/`를 읽어 화면에 표시 |
 
-수집은 `scripts/check.py`가 한다. 출처를 읽어 직전 스냅샷과 비교하고 새 항목을 `data/pending.json`에 쌓는다. `pc_only` 출처는 PC가 아닌 곳에서는 접속하지 않고 PC 수집의 마지막 결과를 그대로 싣는다. PC 수집이 4일 넘게 없으면 실패로 표시한다. PC가 꺼져 있던 날의 항목은 다음 PC 수집 때 한꺼번에 잡힌다. 모든 출처가 실패하면(실행 환경의 망 차단) 마지막 정상 결과를 덮어쓰지 않고 점검 기록에 실패 한 줄만 남긴다.
+수집은 하루 한 번이다. 오늘 수집이 실패 없이 끝난 기록이 있으면 `scripts/check.py --skip-if-done`은 아무것도 하지 않는다. 수집은 `scripts/check.py`가 한다. 출처를 읽어 직전 스냅샷과 비교하고 새 항목을 `data/pending.json`에 쌓는다. `pc_only` 출처는 PC가 아닌 곳에서는 접속하지 않고 PC 수집의 마지막 결과를 그대로 싣는다. PC 수집이 4일 넘게 없으면 실패로 표시한다. PC가 꺼져 있던 날의 항목은 다음 PC 수집 때 한꺼번에 잡힌다. 모든 출처가 실패하면(실행 환경의 망 차단) 마지막 정상 결과를 덮어쓰지 않고 점검 기록에 실패 한 줄만 남긴다.
 
 ## 파일
 

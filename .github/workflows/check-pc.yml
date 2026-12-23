@@ -2,13 +2,11 @@ name: pc-check
 
 # 국내 PC(self-hosted runner)에서 수집한다. 한국거래소 규정 사이트처럼 해외·데이터센터 접속을
 # 막는 출처(sources.json의 pc_only)는 여기서만 수집된다.
-# - 평일 10시(한국 시각). 그 전에 요청으로 이미 정상 수집했으면 건너뛴다.
+# - 예약 없이 요청(pc-request.txt)이 올라올 때만 돈다. 평일 10시 수집이 실패했거나 PC 전용 출처가 남았을 때 요청이 온다.
 # - PC가 꺼져 있으면 실행이 대기하다가 PC가 켜지면 돈다(GitHub는 하루까지 대기).
 #   그 사이 못 잡은 항목은 다음 수집 때 한꺼번에 잡힌다.
 # 공개 저장소이므로 이 워크플로는 pull_request로 돌지 않게 둔다.
 on:
-  schedule:
-    - cron: "0 1 * * 1-5"
   workflow_dispatch:
   # 수집에 실패한 출처가 있으면 scripts/collect.sh가 pc-request.txt를 올린다. 그러면 PC가 바로 수집한다.
   push:

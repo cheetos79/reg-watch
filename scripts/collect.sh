@@ -25,6 +25,22 @@ print(last.get("failed", ""), last.get("checked", ""), last.get("at", ""))
 '
 }
 
+# PC에서만 읽히는 출처(sources.json의 pc_only)가 오늘 수집됐으면 yes
+pc_fresh() {
+  python3 -c '
+import json
+from datetime import datetime, timedelta, timezone
+today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+ids = {s["id"] for s in json.load(open("sources.json", encoding="utf-8"))["sources"] if s.get("pc_only")}
+try:
+    rows = json.load(open("data/status.json", encoding="utf-8")).get("sources", [])
+except Exception:
+    rows = []
+ok = {r["id"] for r in rows if r.get("id") in ids and r.get("ok") and str(r.get("checked_at", "")).startswith(today)}
+print("yes" if ok == ids else "no")
+'
+}
+
 now_kst() {
   python3 -c '
 import sys
@@ -36,17 +52,22 @@ print(datetime.now(timezone(timedelta(hours=9))).strftime(sys.argv[1]))
 direct=3
 if [ "${FORCE_REMOTE:-0}" != "1" ]; then
   # 여기서 전부 막히는 것은 환경 탓이고 곧 GitHub 서버 수집으로 넘어가므로 점검 기록에는 남기지 않는다
-  python3 scripts/check.py --no-fail-log
+  # 하루 한 번: 오늘 수집이 이미 실패 없이 끝났으면 check.py가 아무것도 하지 않고 0으로 끝난다
+  python3 scripts/check.py --no-fail-log --skip-if-done
   direct=$?
 fi
 
 if [ "$direct" -eq 0 ]; then
   read -r failed checked at <<<"$(last_run)"
   if [ "${failed:-1}" = "0" ]; then
-    echo "수집 완료: 직접 수집, 출처 ${checked}곳 정상"
-    exit 0
+    if [ "$(pc_fresh)" = "yes" ]; then
+      echo "수집 완료: 출처 ${checked}곳 정상"
+      exit 0
+    fi
+    echo "PC에서만 읽히는 출처가 오늘 수집되지 않음. PC에 수집을 맡김"
+  else
+    echo "직접 수집에서 ${failed}곳 실패. GitHub 서버와 PC에 수집을 맡김"
   fi
-  echo "직접 수집에서 ${failed}곳 실패. GitHub 서버에 수집을 맡김"
 else
   echo "이 환경에서는 수집할 수 없음. GitHub 서버에 수집을 맡김"
 fi

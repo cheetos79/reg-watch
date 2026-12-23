@@ -1,14 +1,13 @@
 name: daily-check
 
-# 출처를 수집한다. 도는 경우는 세 가지다.
-# 1. 요청: collect-request.txt가 바뀌어 올라오면 바로 돈다. 8시 30분 예약 작업이 자기 환경에서
-#    사이트에 접속하지 못할 때 scripts/collect.sh로 이 파일을 올려 수집을 맡긴다.
-# 2. 예약: 평일 오전 7시 40분(한국 시각)으로 걸어 두었으나 GitHub 예약은 몇 시간 늦게 도는 일이 잦다.
-#    그래서 오후 보조 수집으로 본다. 이때 잡힌 항목은 다음 날 아침 보고서에 들어간다.
+# 출처를 수집한다. 하루 한 번이 원칙이라, 오늘 수집이 실패 없이 끝난 기록이 있으면 아무것도 하지 않는다.
+# 1. 요청: collect-request.txt가 바뀌어 올라오면 바로 돈다. 평일 10시 예약 작업의 수집에 실패한 출처가
+#    있을 때 scripts/collect.sh가 이 파일을 올려 수집을 맡긴다.
+# 2. 예약: 평일 13시(한국 시각) 예비 수집. GitHub 예약은 늦게 도는 일이 잦다.
 # 3. 수집 코드나 출처 목록이 바뀌어 올라왔을 때.
 on:
   schedule:
-    - cron: "40 22 * * 0-4"
+    - cron: "0 4 * * 1-5"
   workflow_dispatch:
   push:
     branches: [main]
@@ -32,7 +31,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: 출처 수집
-        run: python3 scripts/check.py || echo "check.py exit $?"
+        # 하루 한 번: 오늘 수집이 이미 실패 없이 끝났으면(PC 수집 포함) 다시 수집하지 않는다
+        run: |
+          git pull -q origin main || true
+          python3 scripts/check.py --skip-if-done || echo "check.py exit $?"
       - name: 결과 저장
         run: |
           git config user.name "reg-watch-bot"

@@ -334,6 +334,10 @@ def run(args):
     status = load_json(status_path, {"runs": []})
 
     today = now_kst().strftime("%Y-%m-%d")
+    last = status.get("last", {})
+    if args.skip_if_done and last.get("date") == today and last.get("failed") == 0:
+        print("오늘 수집이 이미 정상으로 끝남(%s). 다시 수집하지 않음" % last.get("at", ""), flush=True)
+        return 0
     cutoff = (now_kst() - timedelta(days=args.backfill)).strftime("%Y-%m-%d") if args.backfill else None
     pending_keys = {(p["source"], p["key"]) for p in pending["items"]}
     report, new_items = [], []
@@ -445,6 +449,8 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--backfill", type=int, default=0)
+    ap.add_argument("--skip-if-done", action="store_true",
+                    help="오늘 수집이 실패 없이 끝난 기록이 있으면 아무것도 하지 않음(하루 한 번만 수집)")
     ap.add_argument("--no-fail-log", action="store_true",
                     help="모든 출처가 실패해도 점검 기록에 남기지 않음(collect.sh가 GitHub 서버 수집으로 넘길 때 씀)")
     sys.exit(run(ap.parse_args()))
