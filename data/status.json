@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-24",
+   "at": "2026-12-24 20:20",
+   "checked": 25,
+   "failed": 2,
+   "new": 4,
+   "matched": 0
+  },
+  {
+   "date": "2026-12-24",
    "at": "2026-12-24 08:37",
    "checked": 25,
    "failed": 2,
@@ -472,22 +480,14 @@
    "failed": 0,
    "new": 0,
    "matched": 0
-  },
-  {
-   "date": "2026-11-24",
-   "at": "2026-11-24 09:12",
-   "checked": 25,
-   "failed": 0,
-   "new": 45,
-   "matched": 11
   }
  ],
  "last": {
   "date": "2026-12-24",
-  "at": "2026-12-24 08:37",
+  "at": "2026-12-24 20:20",
   "checked": 25,
   "failed": 2,
-  "new": 0,
+  "new": 4,
   "matched": 0
  },
  "sources": [
@@ -663,9 +663,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 3,
    "error": "",
-   "latest": "2026-12-23"
+   "latest": "2026-12-24"
   },
   {
    "id": "fss_rule",
@@ -685,9 +685,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-23"
+   "latest": "2026-12-24"
   },
   {
    "id": "krx_rev",
@@ -698,7 +698,8 @@
    "count": 0,
    "new": 0,
    "error": "ValueError: 항목을 하나도 읽지 못함(사이트 구조 변경 가능)",
-   "checked_at": "2026-12-24 08:36"
+   "checked_at": "2026-12-24 08:36",
+   "carried": true
   },
   {
    "id": "krx_notice",
@@ -709,7 +710,8 @@
    "count": 0,
    "new": 0,
    "error": "ValueError: 항목을 하나도 읽지 못함(사이트 구조 변경 가능)",
-   "checked_at": "2026-12-24 08:36"
+   "checked_at": "2026-12-24 08:36",
+   "carried": true
   },
   {
    "id": "kasb_std",
