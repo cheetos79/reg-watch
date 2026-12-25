@@ -1,3 +1,40 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330026402|2026-12-28",
+   "title": "증권·파생상품시장 증거금 관리지침",
+   "date": "2026-12-28",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": false,
+   "hints": [
+    "지침"
+   ],
+   "found": "2026-12-25"
+  },
+  {
+   "source": "krx_notice",
+   "source_name": "한국거래소 규정 제·개정 예고",
+   "area": "공시",
+   "key": "330036025",
+   "title": "코스닥시장 공시규정 시행세칙 개정 예고",
+   "date": "2026-12-23",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "공시",
+    "코스닥",
+    "규정",
+    "세칙"
+   ],
+   "found": "2026-12-25",
+   "detail": ""
+  }
+ ]
 }

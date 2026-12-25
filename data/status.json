@@ -2,6 +2,14 @@
  "runs": [
   {
    "date": "2026-12-25",
+   "at": "2026-12-25 18:12",
+   "checked": 25,
+   "failed": 0,
+   "new": 2,
+   "matched": 1
+  },
+  {
+   "date": "2026-12-25",
    "at": "2026-12-25 08:35",
    "checked": 25,
    "failed": 2,
@@ -472,23 +480,15 @@
    "failed": 9,
    "new": 10,
    "matched": 2
-  },
-  {
-   "date": "2026-11-25",
-   "at": "2026-11-25 08:33",
-   "checked": 25,
-   "failed": 25,
-   "new": 0,
-   "matched": 0
   }
  ],
  "last": {
   "date": "2026-12-25",
-  "at": "2026-12-25 08:35",
+  "at": "2026-12-25 18:12",
   "checked": 25,
-  "failed": 2,
-  "new": 0,
-  "matched": 0
+  "failed": 0,
+  "new": 2,
+  "matched": 1
  },
  "sources": [
   {
@@ -694,24 +694,24 @@
    "name": "한국거래소 최근 개정 규정",
    "area": "공시",
    "type": "board",
-   "ok": false,
-   "count": 0,
-   "new": 0,
-   "error": "ValueError: 항목을 하나도 읽지 못함(사이트 구조 변경 가능)",
-   "checked_at": "2026-12-24 08:36",
-   "carried": true
+   "ok": true,
+   "count": 10,
+   "new": 1,
+   "error": "",
+   "checked_at": "2026-12-25 18:12",
+   "latest": "2027-01-01"
   },
   {
    "id": "krx_notice",
    "name": "한국거래소 규정 제·개정 예고",
    "area": "공시",
    "type": "board",
-   "ok": false,
-   "count": 0,
-   "new": 0,
-   "error": "ValueError: 항목을 하나도 읽지 못함(사이트 구조 변경 가능)",
-   "checked_at": "2026-12-24 08:36",
-   "carried": true
+   "ok": true,
+   "count": 8,
+   "new": 1,
+   "error": "",
+   "checked_at": "2026-12-25 18:12",
+   "latest": "2026-12-23"
   },
   {
    "id": "kasb_std",
