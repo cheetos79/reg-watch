@@ -35,6 +35,20 @@
    ],
    "found": "2026-12-25",
    "detail": ""
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250649",
+   "title": "최근 민원사례로 알아보는 생명보험 가입유지시 유의사항",
+   "date": "2026-12-27",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250649&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250649&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-28"
   }
  ]
 }
