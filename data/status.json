@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-12-29",
+   "at": "2026-12-29 08:34",
+   "checked": 25,
+   "failed": 0,
+   "new": 9,
+   "matched": 1
+  },
+  {
    "date": "2026-12-28",
    "at": "2026-12-28 08:33",
    "checked": 25,
@@ -472,23 +480,15 @@
    "failed": 0,
    "new": 6,
    "matched": 0
-  },
-  {
-   "date": "2026-11-25",
-   "at": "2026-11-25 08:44",
-   "checked": 25,
-   "failed": 0,
-   "new": 0,
-   "matched": 0
   }
  ],
  "last": {
-  "date": "2026-12-28",
-  "at": "2026-12-28 08:33",
+  "date": "2026-12-29",
+  "at": "2026-12-29 08:34",
   "checked": 25,
   "failed": 0,
-  "new": 1,
-  "matched": 0
+  "new": 9,
+  "matched": 1
  },
  "sources": [
   {
@@ -553,9 +553,9 @@
    "type": "law",
    "ok": true,
    "count": 15,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-03-06"
+   "latest": "2026-12-29"
   },
   {
    "id": "law_commercial_dec",
@@ -663,9 +663,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 5,
    "error": "",
-   "latest": "2026-12-24"
+   "latest": "2026-12-28"
   },
   {
    "id": "fss_rule",
@@ -685,9 +685,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 3,
    "error": "",
-   "latest": "2026-12-27"
+   "latest": "2026-12-28"
   },
   {
    "id": "krx_rev",
@@ -698,7 +698,7 @@
    "count": 10,
    "new": 0,
    "error": "",
-   "checked_at": "2026-12-28 08:33",
+   "checked_at": "2026-12-29 08:33",
    "latest": "2027-01-01"
   },
   {
@@ -710,7 +710,7 @@
    "count": 8,
    "new": 0,
    "error": "",
-   "checked_at": "2026-12-28 08:33",
+   "checked_at": "2026-12-29 08:33",
    "latest": "2026-12-23"
   },
   {
