@@ -1,6 +1,14 @@
 {
  "runs": [
   {
+   "date": "2026-12-30",
+   "at": "2026-12-30 08:34",
+   "checked": 25,
+   "failed": 0,
+   "new": 18,
+   "matched": 2
+  },
+  {
    "date": "2026-12-29",
    "at": "2026-12-29 08:34",
    "checked": 25,
@@ -472,23 +480,15 @@
    "failed": 0,
    "new": 14,
    "matched": 4
-  },
-  {
-   "date": "2026-11-25",
-   "at": "2026-11-25 14:03",
-   "checked": 25,
-   "failed": 0,
-   "new": 6,
-   "matched": 0
   }
  ],
  "last": {
-  "date": "2026-12-29",
-  "at": "2026-12-29 08:34",
+  "date": "2026-12-30",
+  "at": "2026-12-30 08:34",
   "checked": 25,
   "failed": 0,
-  "new": 9,
-  "matched": 1
+  "new": 18,
+  "matched": 2
  },
  "sources": [
   {
@@ -553,7 +553,7 @@
    "type": "law",
    "ok": true,
    "count": 15,
-   "new": 1,
+   "new": 0,
    "error": "",
    "latest": "2026-12-29"
   },
@@ -652,9 +652,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
-   "latest": "2026-12-16"
+   "latest": "2026-12-29"
   },
   {
    "id": "fsc_press",
@@ -663,9 +663,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 5,
+   "new": 7,
    "error": "",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
    "id": "fss_rule",
@@ -685,9 +685,9 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 7,
    "error": "",
-   "latest": "2026-12-28"
+   "latest": "2026-12-30"
   },
   {
    "id": "krx_rev",
@@ -696,10 +696,10 @@
    "type": "board",
    "ok": true,
    "count": 10,
-   "new": 0,
+   "new": 3,
    "error": "",
-   "checked_at": "2026-12-29 08:33",
-   "latest": "2027-01-01"
+   "checked_at": "2026-12-30 08:33",
+   "latest": "2027-01-04"
   },
   {
    "id": "krx_notice",
@@ -710,7 +710,7 @@
    "count": 8,
    "new": 0,
    "error": "",
-   "checked_at": "2026-12-29 08:33",
+   "checked_at": "2026-12-30 08:33",
    "latest": "2026-12-23"
   },
   {
