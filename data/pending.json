@@ -1,3 +1,60 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250723",
+   "title": "보험계약을 장기간 유지할 유인이 강화되도록 ’27.1.1일부터 판매수수료 분급제가 시행됩니다",
+   "date": "2026-12-30",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250723&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250723&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-31"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250722",
+   "title": "2026년 상반기 대부업 실태조사 결과",
+   "date": "2026-12-30",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250722&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250722&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-31"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250720",
+   "title": "금융권과 함께 아름다운 나눔 성금 전달식 개최",
+   "date": "2026-12-30",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250720&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250720&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-31"
+  },
+  {
+   "source": "fss_press",
+   "source_name": "금융감독원 보도자료",
+   "area": "공시·회계",
+   "key": "250719",
+   "title": "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다",
+   "date": "2026-12-30",
+   "effective": "",
+   "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250719&menuNo=200218",
+   "detail_url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250719&menuNo=200218",
+   "matched": false,
+   "hints": [],
+   "found": "2026-12-31"
+  }
+ ]
 }
