@@ -1,3 +1,80 @@
 {
- "items": []
+ "items": [
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330038061|2027-01-01",
+   "title": "유가증권시장 상장규정 시행세칙",
+   "date": "2027-01-01",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "상장",
+    "유가증권시장",
+    "규정",
+    "세칙"
+   ],
+   "found": "2027-01-01",
+   "detail": ""
+  },
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330038786|2027-01-01",
+   "title": "유가증권시장 업무규정 시행세칙",
+   "date": "2027-01-01",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "유가증권시장",
+    "규정",
+    "세칙"
+   ],
+   "found": "2027-01-01",
+   "detail": ""
+  },
+  {
+   "source": "krx_rev",
+   "source_name": "한국거래소 최근 개정 규정",
+   "area": "공시",
+   "key": "330037064|2027-01-01",
+   "title": "코스닥시장 상장규정 시행세칙",
+   "date": "2027-01-01",
+   "effective": "",
+   "url": "https://rule.krx.co.kr/out/index.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "상장",
+    "코스닥",
+    "규정",
+    "세칙"
+   ],
+   "found": "2027-01-01",
+   "detail": ""
+  },
+  {
+   "source": "kasb_std",
+   "source_name": "한국회계기준원 회계기준 게시판",
+   "area": "회계",
+   "key": "2510",
+   "title": "[KARI REPORT] AI가 회계감사업계에 미치는 영향에 관한 연구 AI와 제도가 회계법인의 인력구조와 신입 회계사 수요에 미치는 영향",
+   "date": "2026-12-31",
+   "effective": "",
+   "url": "https://www.kasb.or.kr/front/boardA/List2002.do",
+   "detail_url": "",
+   "matched": true,
+   "hints": [
+    "회계"
+   ],
+   "found": "2027-01-01",
+   "detail": ""
+  }
+ ]
 }
